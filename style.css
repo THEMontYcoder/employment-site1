@@ -1,0 +1,538 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #222;
+}
+
+/* Navbar */
+.navbar {
+  background: #004080;
+  color: #fff;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  background: #0059b3;
+}
+
+/* Navbar user greeting + logout */
+.nav-user#user-greeting {
+  color: #ffffff;
+  padding: 0 8px;
+  font-weight: 500;
+}
+
+#logout-btn {
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+
+#logout-btn:hover {
+  background: #ffffff;
+  color: #004080;
+}
+
+
+/* Auth buttons (Sign In / Sign Up) */
+.signin-btn a {
+  border: 2px solid #ffffff;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-weight: 500;
+}
+
+.signin-btn a:hover {
+  background: #ffffff;
+  color: #004080;
+}
+
+/* Sign Up ko thoda primary button jaisa */
+.signup-btn a {
+  background: #ffffff;
+  color: #004080;
+  font-weight: bold;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 2px solid #ffffff;
+  margin-left: 4px;
+}
+
+.signup-btn a:hover {
+  background: #0059b3;
+  color: #ffffff;
+  border-color: #0059b3;
+}
+
+
+
+
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 40px;
+  left: 0;
+  background: white;
+  color: black;
+  min-width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+}
+
+.dropdown-menu li {
+  width: 100%;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px;
+  color: black;
+}
+
+.dropdown-menu a:hover {
+  background: #f0f0f0;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 25px;
+  padding: 5px 10px;
+  margin-left: 20px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 14px;
+  border-radius: 25px;
+  width: 220px;
+}
+
+.search-box button {
+  background: #0059b3;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-box button:hover {
+  background: #003f7d;
+}
+
+/* Mobile menu button */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Main content */
+.main-content {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.page-title {
+  margin-bottom: 15px;
+}
+
+/* Jobs list */
+.jobs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.job-card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.job-card h3 {
+  color: #004080;
+}
+
+.job-description {
+  font-size: 14px;
+  color: #555;
+}
+
+.view-btn {
+  margin-top: 10px;
+  align-self: flex-start;
+  background: #004080;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  background: #0059b3;
+}
+
+/* Job details */
+.job-details-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.job-details-card h1 {
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  margin-top: 15px;
+  background: #eee;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background: #ddd;
+}
+
+/* Info sections */
+.info-section {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.info-section h2 {
+  margin-bottom: 8px;
+}
+
+/* Error text */
+.error-text {
+  color: red;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    width: 100%;
+    background: #004080;
+    padding: 10px 0;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    background: #003366;
+  }
+
+  .dropdown-menu a {
+    color: white;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .jobs-list {
+    grid-template-columns: 1fr;
+  }
+}
+/* Job details page */
+.job-details-page {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 15px;
+  display: grid;
+  grid-template-columns: 2fr 1.5fr;
+  gap: 20px;
+}
+
+.job-details-card,
+.apply-section,
+.info-section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.apply-section h2 {
+  margin-top: 0;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.form-row input,
+.form-row textarea {
+  padding: 8px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.apply-btn {
+  background: #0059b3;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.apply-btn:hover {
+  background: #004088;
+}
+
+.apply-message {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .job-details-page {
+    grid-template-columns: 1fr;
+  }
+}
+.admin-login-page,
+.admin-dashboard {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.admin-card,
+.admin-section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.admin-table th {
+  background: #f5f5f5;
+}
+/* Admin login page styles */
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #0059b3;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #003f80;
+}
+
+.login-container #msg {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.login-container .small-text {
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.login-container .small-text a {
+  color: #0059b3;
+  text-decoration: none;
+}
+
+.login-container .small-text a:hover {
+  text-decoration: underline;
+}
+
+#signin-msg,
+#signup-msg {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* Toast notifications */
+.toast-container {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.toast {
+  min-width: 220px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  font-size: 14px;
+  color: #fff;
+  animation: fadeInOut 3s forwards;
+}
+
+.toast-success { background: #28a745; }
+.toast-error   { background: #dc3545; }
+.toast-info    { background: #007bff; }
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translateY(-10px); }
+  10%  { opacity: 1; transform: translateY(0); }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-10px); }
+}
+
+/* Admin / dashboard table polish */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.admin-table th {
+  background: #f5f5f5;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  background: #eef3ff;
+  color: #004080;
+}
+
+
+
+
+
